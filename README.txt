@@ -1,4 +1,4 @@
-CASA LUNA — BRIGHT PINK ANIMATED WEBSITE
+CASA LUNA —
 
 This version uses a brighter, softer blush-pink palette with warm ivory and champagne accents.
 It retains the animated hero, scroll reveal transitions, hover interactions, reading progress bar,
